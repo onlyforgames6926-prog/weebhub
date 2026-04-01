@@ -1,0 +1,39 @@
+════════════════════════════════════════════════════════════
+   WEEBHUB - COMPLETE PROJECT BUNDLE FOR GITHUB GIST
+════════════════════════════════════════════════════════════
+
+📱 MOBILE-FRIENDLY INSTRUCTIONS:
+
+1. Go to: https://gist.github.com/
+2. Click "Create new gist"
+3. Copy-paste each file below
+4. Make it public
+5. Share the gist URL
+6. Clone when on computer: git clone <gist-url>
+
+OR use this ready-to-paste format for a single gist:
+
+════════════════════════════════════════════════════════════
+PASTE THIS INTO ONE GIST FILE:
+════════════════════════════════════════════════════════════
+
+This bundle contains instructions to download the complete WeebHub project.
+
+DOWNLOAD OPTIONS:
+
+1. USE WGET (Easiest on Linux/Mac):
+   wget https://your-server.com/weebhub-complete.tar.gz
+   tar -xzf weebhub-complete.tar.gz
+
+2. USE CURL:
+   curl -O https://your-server.com/weebhub-complete.tar.gz
+   tar -xzf weebhub-complete.tar.gz
+
+3. GITHUB CLONE:
+   git clone https://github.com/YOUR_USERNAME/weebhub.git
+
+4. MANUAL SETUP (Copy files from below):
+
+[All files would be listed here]
+
+════════════════════════════════════════════════════════════
